@@ -3,21 +3,33 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --creme: #faf6f0;
+  --creme-dark: #f0e9df;
+  --creme-deep: #e5d9cb;
+  --brun: #3d2314;
+  --brun-mid: #5c3620;
+  --brun-light: #8b5e3c;
+  --terre: #c4753a;
+  --terre-light: #d98f56;
+  --terre-pale: #f5e6d6;
+  --vert-herbe: #4a6741;
+  --vert-pale: #eaf0e8;
+  --blanc: #fffdf9;
+  --text: #2a1a0e;
+  --muted: #8a7060;
+  --or-chaud: #c8922a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans), sans-serif;
+  background: var(--creme);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.75;
 }
 
 @layer utilities {
